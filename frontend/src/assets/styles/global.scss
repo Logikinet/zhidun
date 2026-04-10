@@ -1,0 +1,45 @@
+:root {
+  --zsd-bg: #f1f5f9;
+  --zsd-surface: #ffffff;
+  --zsd-border: #dbe3ee;
+  --zsd-text: #0f172a;
+  --zsd-subtext: #475569;
+  --zsd-primary: #0f766e;
+  --zsd-primary-strong: #115e59;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  color: var(--zsd-text);
+  background:
+    radial-gradient(90rem 45rem at -20% -10%, rgba(14, 116, 144, 0.15), transparent 60%),
+    radial-gradient(70rem 35rem at 110% 10%, rgba(29, 78, 216, 0.16), transparent 50%),
+    var(--zsd-bg);
+  font-family:
+    "Source Han Sans SC",
+    "PingFang SC",
+    "HarmonyOS Sans SC",
+    "Microsoft YaHei",
+    sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+.zsd-card {
+  border: 1px solid var(--zsd-border);
+  border-radius: 14px;
+  background: var(--zsd-surface);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+}

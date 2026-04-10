@@ -1,0 +1,34 @@
+{
+  "name": "zhishen-dun-frontend",
+  "version": "1.0.0",
+  "description": "智审盾 - 网络敏感信息智能审核系统",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "vue": "^3.3.0",
+    "pinia": "^2.0.0",
+    "axios": "^1.0.0",
+    "element-plus": "^2.3.0",
+    "@element-plus/icons-vue": "^2.0.0",
+    "echarts": "^5.4.0",
+    "file-saver": "^2.0.5",
+    "xlsx": "^0.18.5",
+    "vue-router": "^4.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.0",
+    "vite": "^4.4.0",
+    "sass": "^1.63.0",
+    "@rushstack/eslint-patch": "^1.2.0",
+    "@vue/eslint-config-prettier": "^7.1.0",
+    "eslint": "^8.39.0",
+    "eslint-plugin-vue": "^9.11.0",
+    "prettier": "^2.8.8"
+  }
+}
